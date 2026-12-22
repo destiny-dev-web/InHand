@@ -8,7 +8,7 @@ Open `index.html` in a browser.
 1. Create a repository and upload everything in this folder.
 2. Go to Settings > Pages, choose "Deploy from a branch", then `main` and `/ (root)`.
 3. App: `https://USERNAME.github.io/REPO/`
-4. Admin: `https://USERNAME.github.io/REPO/admin/`
+4. Admin: `https://USERNAME.github.io/REPO/admin.html`
 
 ## Important
 - The admin page is NOT secured. It is only unlinked; anyone with the address can open it.
