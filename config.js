@@ -1,2 +1,2 @@
-const SUPABASE_URL = 'PASTE_PROJECT_URL';
-const SUPABASE_KEY = 'PASTE_ANON_PUBLIC_KEY'; // never the service_role or secret key
+const SUPABASE_URL = 'https://rtrieixwgxwivpnhekrq.supabase.co';
+const SUPABASE_KEY = 'sb_publishable_CoIjKI9Tyrl-UeSZWQVM7g_tbi3lY88'; // never the service_role or secret key
